@@ -10,6 +10,7 @@ Tested on .NET 10 and PostgreSQL 17.
 |---|---|---|
 | [`system-design-small-teams`](system-design-small-teams) | A link shortener grown in stages: index, hot row, event table, roll-up | https://saganote.com/system-design-for-small-teams |
 | [`news-feed-system-design-postgresql`](news-feed-system-design-postgresql) | A news feed in three stages: fan-out on read, fan-out on write, a hybrid for celebrities | https://saganote.com/news-feed-system-design-postgresql |
+| [`notification-system-design-without-kafka`](notification-system-design-without-kafka) | A notification queue on one PostgreSQL table: SKIP LOCKED workers, retries, crash recovery, LISTEN and NOTIFY | https://saganote.com/notification-system-design-without-kafka |
 
 ## Run a sample
 
