@@ -1,0 +1,33 @@
+# System design guides
+
+Small, working samples for a series of guides on system design for small teams: build each system with one app and one database, then see what breaks first as it grows. Each folder is one complete sample that matches one article, so you can run the code you read.
+
+Tested on .NET 10 and PostgreSQL 17.
+
+## Samples
+
+| Folder | What it shows | Article |
+|---|---|---|
+| [`system-design-small-teams`](system-design-small-teams) | A link shortener grown in stages: index, hot row, event table, roll-up | https://saganote.com/system-design-for-small-teams |
+
+## Run a sample
+
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download) and a PostgreSQL server. The quickest way is Docker:
+
+```powershell
+docker run -d --name sd-guides-pg -e POSTGRES_PASSWORD=sample -e POSTGRES_DB=sample -p 5544:5432 postgres:17
+cd system-design-small-teams
+dotnet run
+```
+
+The sample reads its connection string from the `SAMPLE_DB` environment variable. Without it, it uses the Docker command above. It drops and recreates its own tables, so use a throwaway database.
+
+## Notes
+
+- Every sample is small on purpose. Names are neutral and there are no secrets.
+- Timings come from one laptop and one run. Your numbers will differ; the size of the gap between the stages is the point.
+- The samples are teaching code, not a production template.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
