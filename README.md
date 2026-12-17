@@ -13,6 +13,7 @@ Tested on .NET 10 and PostgreSQL 17.
 | [`notification-system-design-without-kafka`](notification-system-design-without-kafka) | A notification queue on one PostgreSQL table: SKIP LOCKED workers, retries, crash recovery, LISTEN and NOTIFY | https://saganote.com/notification-system-design-without-kafka |
 | [`chat-app-system-design-signalr`](chat-app-system-design-signalr) | A chat in stages: SignalR hub, message order, offline catch-up, two servers with a PostgreSQL backplane, paging | https://saganote.com/chat-app-system-design-signalr |
 | [`image-upload-system-design-cloudflare-r2`](image-upload-system-design-cloudflare-r2) | The upload side of an image pipeline: content checks, thumbnails, hash-based object keys | https://saganote.com/image-upload-system-design-cloudflare-r2 |
+| [`event-store-background-jobs-postgresql`](event-store-background-jobs-postgresql) | An event table with checkpoints per subscriber: missed events, crash safety, replay | https://saganote.com/event-store-background-jobs-postgresql |
 
 ## Run a sample
 
