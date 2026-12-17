@@ -12,10 +12,11 @@ Tested on .NET 10 and PostgreSQL 17.
 | [`news-feed-system-design-postgresql`](news-feed-system-design-postgresql) | A news feed in three stages: fan-out on read, fan-out on write, a hybrid for celebrities | https://saganote.com/news-feed-system-design-postgresql |
 | [`notification-system-design-without-kafka`](notification-system-design-without-kafka) | A notification queue on one PostgreSQL table: SKIP LOCKED workers, retries, crash recovery, LISTEN and NOTIFY | https://saganote.com/notification-system-design-without-kafka |
 | [`chat-app-system-design-signalr`](chat-app-system-design-signalr) | A chat in stages: SignalR hub, message order, offline catch-up, two servers with a PostgreSQL backplane, paging | https://saganote.com/chat-app-system-design-signalr |
+| [`image-upload-system-design-cloudflare-r2`](image-upload-system-design-cloudflare-r2) | The upload side of an image pipeline: content checks, thumbnails, hash-based object keys | https://saganote.com/image-upload-system-design-cloudflare-r2 |
 
 ## Run a sample
 
-You need the [.NET 10 SDK](https://dotnet.microsoft.com/download) and a PostgreSQL server. The quickest way is Docker:
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download). Most samples also need a PostgreSQL server; the image upload sample does not. The quickest way is Docker:
 
 ```powershell
 docker run -d --name sd-guides-pg -e POSTGRES_PASSWORD=sample -e POSTGRES_DB=sample -p 5544:5432 postgres:17
