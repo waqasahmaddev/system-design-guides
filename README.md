@@ -14,6 +14,7 @@ Tested on .NET 10 and PostgreSQL 17.
 | [`chat-app-system-design-signalr`](chat-app-system-design-signalr) | A chat in stages: SignalR hub, message order, offline catch-up, two servers with a PostgreSQL backplane, paging | https://saganote.com/chat-app-system-design-signalr |
 | [`image-upload-system-design-cloudflare-r2`](image-upload-system-design-cloudflare-r2) | The upload side of an image pipeline: content checks, thumbnails, hash-based object keys | https://saganote.com/image-upload-system-design-cloudflare-r2 |
 | [`event-store-background-jobs-postgresql`](event-store-background-jobs-postgresql) | An event table with checkpoints per subscriber: missed events, crash safety, replay | https://saganote.com/event-store-background-jobs-postgresql |
+| [`cms-system-design`](cms-system-design) | The read side of a publishing platform: draft and published copies, rebuilds after bursts, streaming a sitemap | https://saganote.com/cms-system-design |
 
 ## Run a sample
 
